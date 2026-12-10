@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/ArkUIFirstPage",
+    "pages/RankPage",
+    "pages/ToDoPage",
+    "pages/MagicIndicatorPage"
+  ]
+}

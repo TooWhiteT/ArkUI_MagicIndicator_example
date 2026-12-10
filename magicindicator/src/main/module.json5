@@ -1,0 +1,7 @@
+{
+  "module": {
+    "name": "magicindicator",
+    "type": "har",
+    "deviceTypes": ["phone", "tablet"]
+  }
+}

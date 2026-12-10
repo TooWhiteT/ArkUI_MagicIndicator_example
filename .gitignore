@@ -1,0 +1,15 @@
+/node_modules
+/oh_modules
+/local.properties
+.DS_Store
+.ohpmrc
+*.p12
+*.p7b
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test

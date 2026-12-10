@@ -1,0 +1,14 @@
+{
+  "name": "magicindicator",
+  "version": "1.0.0",
+  "author": {
+    "name": "TooWhiteT",
+    "url": "https://github.com/TooWhiteT/ArkUI_MagicIndicator_example",
+    "email": "toowhitedog@outlook.com"
+  },
+  "description": "ArkUI pager indicators based on MagicIndicator(https://github.com/hackware1993/MagicIndicator) latest.",
+  "repository": "https://github.com/TooWhiteT/ArkUI_MagicIndicator_example",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {}
+}
